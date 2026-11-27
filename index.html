@@ -79,7 +79,7 @@
   h2 { font: 600 13px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--faint); margin: 0 0 24px; }
 
   /* Proof numbers */
-  .proof { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+  .proof { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
   .stat { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px; }
   .stat b { display: block; font: 600 26px/1.1 var(--serif); color: var(--ink); margin-bottom: 8px; }
   .stat span { font-size: 14px; line-height: 1.45; color: var(--muted); display: block; }
@@ -141,7 +141,7 @@
   <div>
     <p class="eyebrow">GTM Engineer · Boston</p>
     <h1>Mustafa Kutay Ebiclioglu</h1>
-    <p class="lede">I build the <strong>revenue systems and data</strong> that sales, marketing and executive teams run on: Salesforce automation, comp plans, forecasts and the pipelines underneath them. Since 2019 I've done this <strong>alongside CROs, strategy leads and global sales teams</strong> at growth-stage companies.</p>
+    <p class="lede">I build the <strong>revenue systems and data</strong> that sales, marketing and executive teams run on: Salesforce automation, comp plans, forecasts and the pipelines underneath them. Since 2019 I've done this <strong>alongside CROs, the C-suite and global sales teams</strong> at fast-growing companies, from the first pipeline to the board-level number.</p>
     <div class="actions">
       <a class="btn" href="https://www.linkedin.com/in/mkebiclioglu/" rel="me noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
@@ -156,10 +156,12 @@
 <section aria-labelledby="proof">
   <h2 id="proof">Selected results</h2>
   <div class="proof">
-    <div class="stat"><b>$150M</b><span>Series E raise backed by my LTV and retention analysis</span><em>Formlabs</em></div>
-    <div class="stat"><b>6 figures</b><span>Annual warehouse savings from the most expensive transformations</span><em>CarGurus</em></div>
-    <div class="stat"><b>$15K+</b><span>Saved moving the sales team from Outreach to Salesforce HVS</span><em>Formlabs</em></div>
-    <div class="stat"><b>0.5 days</b><span>Average quote turnaround for sales reps, at the highest quote volume on the team</span><em>Granite Telecom</em></div>
+    <div class="stat"><b>$5M+</b><span>Upsell opportunities found by joining printer telemetry with Salesforce data</span><em>Formlabs</em></div>
+    <div class="stat"><b>~$5M</b><span>Incremental annual revenue from a self-training churn model in production</span><em>Nespresso</em></div>
+    <div class="stat"><b>50%</b><span>OPEX reduction over two years, tracked in reporting I took to the C-suite every month</span><em>Formlabs</em></div>
+    <div class="stat"><b>5%</b><span>Lift in marketing incrementality from the A/B testing program I led</span><em>Nespresso</em></div>
+    <div class="stat"><b>40+ leads/mo</b><span>From the company's first sales chatbot, built at a hackathon</span><em>Formlabs</em></div>
+    <div class="stat"><b>$150M</b><span>Series E raise supported by my LTV and retention analysis</span><em>Formlabs</em></div>
   </div>
 </section>
 
@@ -168,7 +170,7 @@
   <div class="pillars">
     <div>
       <h3>Revenue systems</h3>
-      <p>Salesforce automation, CPQ and approval workflows, sales-tool migrations, the move from lead-based to account-based selling, and sales compensation plans that reward efficient growth.</p>
+      <p>Salesforce automation, CPQ and approval workflows, sales-tool migrations, account-based selling, sales compensation plans, and AI that brings in leads.</p>
     </div>
     <div>
       <h3>Numbers executives decide on</h3>
@@ -179,7 +181,7 @@
       <p>Pipelines and models in Snowflake, BigQuery, Redshift and Databricks that are monitored, tested before they ship, and cheap to run.</p>
     </div>
   </div>
-  <p class="execs"><strong>Who I've worked with:</strong> the Chief Revenue Officer, VP of Strategy, global Sales and Customer Service leaders across AMER, EMEA and APAC, and engineering leadership.</p>
+  <p class="execs"><strong>Who I've worked with:</strong> the Chief Revenue Officer, VP of Strategy and C-suite in monthly operating reviews, global Sales and Customer Service leaders across AMER, EMEA and APAC, and engineering leadership.</p>
 </section>
 
 <section aria-labelledby="exp">
@@ -189,11 +191,12 @@
     <div class="when">Mar 2026 – now</div>
     <div>
       <h3>CarGurus</h3>
-      <p class="role">Senior Data Analytics Engineer</p>
+      <p class="role">Senior Analytics Engineer</p>
       <ul>
-        <li>Own the reliability and performance of multi-terabyte pipelines behind dealer products, marketplace reporting and machine learning, and lead incident response across teams.</li>
-        <li>Delivered six-figure annualized warehouse savings and rolled out automated checks across three analytics codebases.</li>
-        <li>Set shared reliability, cost and review-speed measures with engineering leadership, and run the operating reviews that use them to set priorities.</li>
+        <li>Own the reliability, performance and cost of the analytics platform behind company-wide reporting: multi-terabyte event and inventory pipelines that feed executive dashboards, dealer products and ML features.</li>
+        <li>Delivered six-figure annualized warehouse savings by profiling queries for the highest-leverage fixes, and built the CI/CD and automated review that catch issues before production.</li>
+        <li>Lead root-cause analysis on high-visibility data incidents across engineering, product and data science, shipping both the fix and the monitoring that prevents a repeat.</li>
+        <li>Set team metrics for speed, cost and quality with engineering leadership, and help modernize the stack with governed data models, a unified semantic layer and AI-assisted engineering.</li>
       </ul>
     </div>
   </div>
@@ -202,9 +205,13 @@
     <div class="when">Apr 2024 – Feb 2026</div>
     <div>
       <h3>Formlabs</h3>
-      <p class="role">Analytics Team Lead</p>
+      <p class="role">Analytics Lead · 3D printing leader, $200M+ revenue, 20% YoY growth</p>
       <ul>
-        <li>Partnered with the CRO, the VP of Strategy and global Sales and Customer Service leaders across AMER, EMEA and APAC on data-backed decisions that improved performance and customer outcomes.</li>
+        <li>Drove $5M+ in upsell opportunities by modeling 3D printer telemetry with Salesforce data in dbt, building company-wide reporting on active printers, print failures and material use.</li>
+        <li>Cut OPEX 50% over two years with dbt expense reporting on NetSuite data, advising the C-suite on progress and next steps in monthly operating reviews.</li>
+        <li>Raised employee efficiency 20% by unifying sales, services and support performance data into one source of truth for data-driven performance reviews.</li>
+        <li>Built the company's first <a href="https://formlabs.com/company/contact/" rel="noopener">sales chatbot</a> at the annual hackathon with Gemini; it brings the sales team 40+ leads a month.</li>
+        <li>Partnered with the CRO, the VP of Strategy and Sales and Customer Service leaders across AMER, EMEA and APAC.</li>
       </ul>
     </div>
   </div>
@@ -213,11 +220,11 @@
     <div class="when">Apr 2022 – Apr 2024</div>
     <div>
       <h3>Nestlé Nespresso</h3>
-      <p class="role">Lead Data Analyst · Senior Data Analyst · Data Analyst</p>
+      <p class="role">Lead Data Analyst · promoted twice in two years</p>
       <ul>
-        <li>Brought data and reporting in-house within six months, working with data engineering and go-to-market teams.</li>
-        <li>Standardized KPIs across go-to-market teams by normalizing Salesforce Marketing Cloud data into consistent weekly reporting.</li>
-        <li>Ran the marketing A/B testing program, and built retention and promotion models plus the MLOps pipelines behind them (Databricks, MLflow).</li>
+        <li>Delivered a 5% lift in marketing incrementality across all customer segments by leading the A/B testing program and building a fully automated experimentation tool (Salesforce Marketing Cloud, Databricks, Power BI). Presented results to the C-suite every quarter.</li>
+        <li>Generated ~$5M in incremental annual revenue by productizing a self-training churn model with feature-drift monitoring (LightGBM, MLflow, Hyperopt).</li>
+        <li>Brought data and reporting in-house within six months, and standardized KPIs across go-to-market teams.</li>
       </ul>
     </div>
   </div>
@@ -226,8 +233,9 @@
     <div class="when">Jul 2021 – Apr 2022</div>
     <div>
       <h3>PatientPop, a Tebra company</h3>
-      <p class="role">Data Analyst</p>
+      <p class="role">Data Analyst · SEO and scheduling SaaS for medical providers, $70M ARR</p>
       <ul>
+        <li>Cut sales rep qualification time 20% with a semantic layer in Redshift and dbt that grouped fragmented customer data into provider groups for account-based marketing.</li>
         <li>Automated Salesforce (flows, custom metadata, rollups) to move sales from a lead-based to an account-based model.</li>
         <li>Built a probability-based sales forecast with XGBoost.</li>
         <li>Automated campaign reporting by software and service ARR and NRR for executives, saving 3+ hours of manual work a week.</li>
@@ -239,12 +247,12 @@
     <div class="when">Jan 2020 – Jul 2021</div>
     <div>
       <h3>Formlabs</h3>
-      <p class="role">Sales Operations Analyst · Associate Sales Operations Analyst</p>
+      <p class="role">Sales Operations Analyst · joined at $80M revenue, promoted from Associate in under a year</p>
       <ul>
+        <li>Built the first Redshift-based sales reporting system, giving executives and a 50+ person sales team real-time global financial visibility and saving 5 hours a week of manual reporting.</li>
         <li>Designed the 2021 sales compensation plan around CAC efficiency and rep retention.</li>
         <li>Led the sales team's move from Outreach to Salesforce HVS, saving $15K+.</li>
         <li>Did the LTV and retention analysis that supported the $150M Series E.</li>
-        <li>Built pipelines for attach rates, revenue by geography and vertical, and cost-of-sales projections from NetSuite, Magento and Salesforce.</li>
       </ul>
     </div>
   </div>
@@ -306,17 +314,13 @@
       <h3>Certifications</h3>
       <ul>
         <li>Salesforce Certified Administrator <span>2019</span></li>
-        <li>Salesforce Certified Associate <span>2023</span></li>
         <li>Salesforce Certified AI Associate <span>2023</span></li>
-        <li>Microsoft Certified: Azure Fundamentals <span>2023</span></li>
-        <li>Databricks Certified ML Associate <span>2024</span></li>
       </ul>
     </div>
     <div>
       <h3>Education</h3>
       <ul>
-        <li>Boston University, BA Economics and Business <span>2019</span></li>
-        <li>Causal Inference, University of Pennsylvania <span>2024</span></li>
+        <li>Boston University, BA in Economics, minor in Business Administration <span>2019</span></li>
       </ul>
       <h3 style="margin-top:20px">Languages</h3>
       <ul>
