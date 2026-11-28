@@ -113,6 +113,9 @@
   .card h3 em { font-style: normal; font-size: 11.5px; font-weight: 500; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; height: fit-content; white-space: nowrap; }
   .card p { margin: 0 0 12px; font-size: 14px; flex: 1; }
   .card .stack { font-size: 12.5px; color: var(--muted); }
+  .card .repos { font-size: 13.5px; margin: 0 0 8px; color: var(--muted); }
+  .card .repos a { color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .card .repos a:hover { text-decoration: underline; }
 
   /* Footer */
   .fun { margin: 20px 0 0; font-size: 14px; color: var(--muted); }
@@ -302,11 +305,12 @@
       <p>Sales compensation for small teams, run from chat: plans, accelerators, ramps and clawbacks, set up by talking to it.</p>
       <div class="stack">TypeScript · AWS · MCP · Claude</div>
     </a>
-    <a class="card" href="https://github.com/mkebiclioglu/formlabs-claude-skills" rel="noopener">
+    <div class="card">
       <h3>Print from Claude <em>Open source</em></h3>
-      <p>Prepare and send jobs to Formlabs 3D printers from Claude Code, with an MCP server on npm and a headless Linux build.</p>
+      <p>Prepare and send jobs to Formlabs 3D printers from Claude Code, Claude Desktop, Cursor or any MCP client, with a headless Linux build.</p>
+      <div class="repos"><a href="https://github.com/mkebiclioglu/formlabs-local-mcp" rel="noopener">MCP server</a> · <a href="https://github.com/mkebiclioglu/formlabs-claude-skills" rel="noopener">Claude Code plugin</a> · <a href="https://github.com/mkebiclioglu/preform-linux" rel="noopener">Linux build</a></div>
       <div class="stack">TypeScript · MCP · 2.5K+ npm downloads</div>
-    </a>
+    </div>
     <a class="card" href="https://github.com/mkebiclioglu/fauxflake" rel="noopener">
       <h3>fauxflake <em>Open source</em></h3>
       <p>dbt + Snowflake CI on DuckDB with synthetic data. No credentials, no warehouse bill.</p>
