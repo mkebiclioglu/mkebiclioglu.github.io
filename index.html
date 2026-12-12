@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mustafa Kutay Ebiclioglu · Forward Deployed Engineer</title>
-<meta name="description" content="Problem solver working in a forward deployed capacity: I embed with sales, marketing and executive teams, find what is holding revenue back, and ship the system that fixes it.">
+<title>Mustafa Kutay Ebiclioglu · Forward-Deployed Engineering &amp; Analytics</title>
+<meta name="description" content="Kutay Ebiclioglu, Senior Data Analytics Engineer at CarGurus in Boston. Selected work in sales operations, data infrastructure and open source.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mustafa Kutay Ebiclioglu · Forward Deployed Engineer">
-<meta property="og:description" content="I embed with revenue teams, find the real problem, and ship the fix.">
+<meta property="og:title" content="Mustafa Kutay Ebiclioglu · Forward-Deployed Engineering &amp; Analytics">
+<meta property="og:description" content="Kutay Ebiclioglu, Senior Data Analytics Engineer at CarGurus in Boston. Selected work in sales operations, data infrastructure and open source.">
 <meta property="og:url" content="https://mkebiclioglu.github.io/">
 <meta property="og:image" content="https://mkebiclioglu.github.io/images/headshot.jpg">
 <meta name="twitter:card" content="summary">
@@ -25,7 +25,7 @@
     --panel: #f7f7f8;
     --ink: #0a0a0b;
     --body: #3f3f46;
-    --muted: #71717a;
+    --muted: #60606a;
     --line: #e4e4e7;
     --accent: #2563eb;
     --good: #047857;
@@ -62,14 +62,12 @@
   .pill svg { width: 14px; height: 14px; fill: currentColor; }
 
   /* Hero */
-  .hero { display: grid; grid-template-columns: 1fr 200px; gap: 48px; align-items: center; padding: 72px 0 56px; }
-  .tag { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px 4px 10px; margin-bottom: 20px; }
-  .tag i { width: 7px; height: 7px; border-radius: 50%; background: var(--good); display: inline-block; }
+  .hero { display: grid; grid-template-columns: 1fr 200px; gap: 48px; align-items: center; padding: 56px 0 48px; }
+  .tag { font-size: 14px; font-weight: 600; color: var(--good); margin: 0 0 14px; }
   h1 { font-size: clamp(34px, 5vw, 50px); line-height: 1.06; letter-spacing: -.035em; font-weight: 700; margin: 0 0 18px; }
-  h1 span { color: var(--muted); }
   .lede { font-size: 18px; line-height: 1.6; margin: 0 0 28px; max-width: 36em; }
   .facts { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: var(--muted); margin: 0; padding: 0; list-style: none; }
-  .facts b { font-weight: 600; }
+  .facts a, .sh a, .job a { color: var(--accent); text-underline-offset: 3px; }
   .photo { width: 200px; height: 200px; border-radius: 20px; object-fit: cover; }
 
   /* Sections */
@@ -78,20 +76,20 @@
   h2 { font-size: 22px; letter-spacing: -.02em; font-weight: 650; margin: 0; }
   .sh p { margin: 0; color: var(--muted); font-size: 14px; }
 
-  /* Impact table */
-  .impact { width: 100%; border-collapse: collapse; font-size: 14.5px; }
-  .impact th { text-align: left; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); padding: 0 16px 10px 0; border-bottom: 1px solid var(--line); }
-  .impact td { padding: 16px 16px 16px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
-  .impact td:first-child { color: var(--ink); font-weight: 500; width: 34%; }
-  .impact td:nth-child(2) { width: 38%; }
-  .impact .res { font-weight: 650; color: var(--good); white-space: nowrap; font-variant-numeric: tabular-nums; }
-  .impact .co { display: block; font-size: 12.5px; color: var(--muted); font-weight: 400; margin-top: 2px; }
+  /* Selected work */
+  .case { display: grid; grid-template-columns: minmax(180px, 1fr) 2fr; gap: 32px; align-items: baseline; padding: 21px 0; border-top: 1px solid var(--line); }
+  .case:last-child { padding-bottom: 0; }
+  .case h3 { font-size: 17px; margin: 0; line-height: 1.4; }
+  .case h3 span { display: block; color: var(--muted); font-size: 13px; font-weight: 500; margin-bottom: 5px; }
+  .case p { margin: 0; }
+  .case strong { color: var(--good); }
 
   /* Experience */
   .job { display: grid; grid-template-columns: 1fr auto; gap: 2px 24px; padding: 20px 0; border-bottom: 1px solid var(--line); }
-  .job:first-of-type { padding-top: 0; }
+  .sh + .job { padding-top: 0; }
+  .job:last-child { border-bottom: 0; padding-bottom: 0; }
   .job h3 { font-size: 16px; font-weight: 600; margin: 0; letter-spacing: -.01em; }
-  .job h3 span { color: var(--muted); font-weight: 400; }
+  .job h3 span { display: block; color: var(--muted); font-weight: 400; }
   .job .when { font-size: 13.5px; color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
   .job .sub { grid-column: 1 / -1; font-size: 13.5px; color: var(--muted); }
   .job ul { grid-column: 1 / -1; margin: 10px 0 0; padding-left: 18px; }
@@ -106,10 +104,10 @@
   .chips span { font-size: 13px; padding: 3px 10px; border-radius: 6px; background: var(--bg); border: 1px solid var(--line); color: var(--body); }
 
   /* Projects */
-  .projects { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .projects { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
   .card { display: flex; flex-direction: column; text-decoration: none; border: 1px solid var(--line); border-radius: 12px; padding: 18px; transition: border-color .15s, background .15s; }
   .card:hover { border-color: var(--accent); background: var(--panel); }
-  .card h3 { font-size: 15px; font-weight: 600; margin: 0 0 6px; display: flex; justify-content: space-between; gap: 8px; }
+  .card h3 { font-size: 17px; font-weight: 600; margin: 0 0 6px; display: flex; justify-content: space-between; gap: 8px; }
   .card h3 em { font-style: normal; font-size: 11.5px; font-weight: 500; color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 1px 8px; height: fit-content; white-space: nowrap; }
   .card p { margin: 0 0 12px; font-size: 14px; flex: 1; }
   .card .stack { font-size: 12.5px; color: var(--muted); }
@@ -118,8 +116,6 @@
   .card .repos a:hover { text-decoration: underline; }
 
   /* Footer */
-  .fun { margin: 20px 0 0; font-size: 14px; color: var(--muted); }
-  .fun a { color: var(--body); }
   footer { border-top: 1px solid var(--line); padding: 32px 0 56px; font-size: 14px; color: var(--muted); }
   footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
   footer a { color: var(--muted); }
@@ -129,10 +125,18 @@
     .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 40px; }
     .photo { order: -1; width: 104px; height: 104px; border-radius: 16px; }
     .skills, .projects { grid-template-columns: 1fr; }
-    .impact thead { display: none; }
-    .impact tr { display: block; padding: 14px 0; border-bottom: 1px solid var(--line); }
-    .impact td { display: block; padding: 2px 0; border: 0; width: auto !important; }
-    .impact td:nth-child(2) { color: var(--body); }
+    .case { grid-template-columns: 1fr; gap: 8px; }
+    .job { grid-template-columns: 1fr; }
+    .sh { flex-wrap: wrap; gap: 6px 16px; }
+    section { padding: 36px 0; }
+    .lede { font-size: 17px; }
+    .brand { white-space: normal; line-height: 1.15; }
+    .wrap { padding: 0 18px; }
+    .links .pill { padding: 7px 10px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .card { transition: none; }
   }
 </style>
 </head>
@@ -142,10 +146,10 @@
   <div class="wrap">
     <a class="brand" href="#top">Mustafa Kutay Ebiclioglu</a>
     <div class="links">
-      <a href="#impact">Impact</a>
+      <a href="#impact">Work</a>
+      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
       <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
       <a class="pill" href="https://www.linkedin.com/in/mkebiclioglu/" rel="me noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
         LinkedIn
@@ -158,133 +162,150 @@
 
 <header class="hero">
   <div>
-    <div class="tag"><i></i>Forward Deployed Engineer · GTM background · Boston</div>
-    <h1>I find the real problem, <span>then ship the fix.</span></h1>
-    <p class="lede">I work in a forward deployed capacity: I embed with sales, marketing and executive teams, figure out what's actually holding revenue back, and ship the system that solves it: CRM automation, forecasts, AI lead capture, and the data pipelines underneath. Since 2019, working side by side with CROs and the C-suite at fast-growing companies.</p>
+    <p class="tag">Forward-deployed engineering · Boston, MA</p>
+    <h1>Hi, I’m Kutay.</h1>
+    <p class="lede">I started out preparing sales quotes and designing commission plans. Today I’m a Senior Data Analytics Engineer at CarGurus, where I help teams catch errors in their data pipelines and spend less on Snowflake.</p>
     <ul class="facts">
-      <li><b>7 years</b> in revenue and data roles</li>
-      <li><b>Now</b> CarGurus</li>
-      <li><b>Before</b> Formlabs · Nespresso · PatientPop</li>
+      <li><a href="#impact">Selected work</a></li>
+      <li><a href="#projects">Side projects</a></li>
+      <li><a href="https://github.com/mkebiclioglu/mkebiclioglu" rel="me noopener">GitHub ↗</a></li>
     </ul>
   </div>
   <img class="photo" src="images/headshot.jpg" alt="Mustafa Kutay Ebiclioglu" width="200" height="200">
 </header>
 
 <section id="impact">
-  <div class="sh"><h2>Problems I've solved</h2><p>Problem → what I built → result</p></div>
-  <table class="impact">
-    <thead><tr><th>Problem</th><th>What I built</th><th>Result</th></tr></thead>
-    <tbody>
-      <tr>
-        <td>Expansion revenue was hidden in printer usage data the sales team never saw<span class="co">Formlabs</span></td>
-        <td>Joined printer telemetry with Salesforce in dbt: company-wide reporting on active printers, failures and material use</td>
-        <td class="res">$5M+ upsell opportunities</td>
-      </tr>
-      <tr>
-        <td>Customers churned before anyone could act<span class="co">Nespresso</span></td>
-        <td>A self-training churn model with drift monitoring, running in production</td>
-        <td class="res">~$5M / yr revenue</td>
-      </tr>
-      <tr>
-        <td>Operating expenses needed a plan the C-suite could track<span class="co">Formlabs</span></td>
-        <td>Expense reporting on NetSuite data, reviewed with the C-suite in monthly operating reviews</td>
-        <td class="res">50% OPEX cut in 2 yrs</td>
-      </tr>
-      <tr>
-        <td>Website visitors had no fast way to reach sales<span class="co">Formlabs</span></td>
-        <td>The company's first sales chatbot, built with Gemini at the annual hackathon</td>
-        <td class="res">40+ leads / month</td>
-      </tr>
-      <tr>
-        <td>Marketing needed proof of which campaigns actually worked<span class="co">Nespresso</span></td>
-        <td>A fully automated A/B testing tool, with quarterly readouts to the C-suite</td>
-        <td class="res">+5% incrementality</td>
-      </tr>
-      <tr>
-        <td>Reps lost time piecing together scattered account records<span class="co">PatientPop</span></td>
-        <td>A semantic layer that grouped customer data into provider accounts for account-based selling</td>
-        <td class="res">20% faster qualification</td>
-      </tr>
-      <tr>
-        <td>Executives and a 50+ person sales team waited on manual reports<span class="co">Formlabs</span></td>
-        <td>The first Redshift-based global sales reporting system, in real time</td>
-        <td class="res">5 hrs / week saved</td>
-      </tr>
-      <tr>
-        <td>The data warehouse bill was growing<span class="co">CarGurus</span></td>
-        <td>Profiled every expensive query and fixed the highest-leverage ones, plus CI checks before production</td>
-        <td class="res">6-figure annual savings</td>
-      </tr>
-    </tbody>
-  </table>
+  <div class="sh"><h2>Selected work</h2></div>
+  <article class="case">
+    <h3><span>CarGurus</span>What drove up Snowflake costs?</h3>
+    <p>I traced Snowflake costs back to individual queries and rewrote the most expensive ones. That saved the company an estimated <strong>six figures a year</strong>.</p>
+  </article>
+  <article class="case">
+    <h3><span>Formlabs</span>Which customers needed more capacity?</h3>
+    <p>Reps could see what customers had bought. I used dbt to show them how often those printers ran, how much material they used and when prints failed, all by Salesforce account. The team identified <strong>over $5M in upsell opportunities</strong>.</p>
+  </article>
+  <article class="case">
+    <h3><span>Nespresso</span>Who was about to stop ordering?</h3>
+    <p>I built a model that flagged customers at risk of leaving, retrained it automatically and monitored it for drift. The retention effort generated <strong>about $5M in additional revenue per year</strong>.</p>
+  </article>
+  <article class="case">
+    <h3><span>Formlabs</span>Were spending cuts on track?</h3>
+    <p>I built monthly expense reports from NetSuite and reviewed them with the executive team. Over two years, <strong>operating expenses fell 50%</strong>.</p>
+  </article>
+</section>
+
+<section id="projects">
+  <div class="sh"><h2>Side projects</h2><p><a href="https://github.com/mkebiclioglu/mkebiclioglu?tab=repositories">All repositories ↗</a></p></div>
+  <div class="projects">
+    <a class="card" href="https://compslate.com" rel="noopener">
+      <h3>CompSlate <em>Product</em></h3>
+      <p>Describe a commission plan in chat. Reps can see what they earned on each deal, including when a higher rate kicked in.</p>
+      <div class="stack">TypeScript · AWS · MCP</div>
+    </a>
+    <a class="card" href="https://github.com/mkebiclioglu/fauxflake" rel="noopener">
+      <h3>fauxflake <em>Open source</em></h3>
+      <p>Run a Snowflake dbt project on your laptop. Generate test data from the SQL and compare rows before and after a change.</p>
+      <div class="stack">Python · DuckDB · dbt</div>
+    </a>
+    <a class="card" href="https://github.com/mkebiclioglu/adaptive-wh-bench" rel="noopener">
+      <h3>Snowflake benchmarks <em>Research</em></h3>
+      <p>I ran three dbt projects 40 times in total. Compare runtime and credit usage on standard and adaptive warehouses.</p>
+      <div class="stack">Python · Snowflake · dbt</div>
+    </a>
+    <div class="card">
+      <h3>Formlabs print tools <em>Open source</em></h3>
+      <p>Prepare a 3D model in chat, check the supports and estimate print time. Save a preview before sending the job to a printer.</p>
+      <div class="repos"><a href="https://github.com/mkebiclioglu/formlabs-local-mcp">MCP server</a> · <a href="https://github.com/mkebiclioglu/formlabs-claude-skills">Claude Code plugin</a> · <a href="https://github.com/mkebiclioglu/preform-linux">Linux setup</a></div>
+      <div class="stack">TypeScript · MCP · Docker</div>
+    </div>
+    <a class="card" href="https://github.com/mkebiclioglu/saas-incidents" rel="noopener">
+      <h3>SaaS incidents <em>Research</em></h3>
+      <p>I counted incidents reported by 36 vendors each month from 2020 through October 2026. The monthly average was 164 in 2020 and 167 in 2026 through October.</p>
+      <div class="stack">Python · Internet Archive</div>
+    </a>
+    <a class="card" href="https://github.com/mkebiclioglu/looker-null-preserver-filter" rel="noopener">
+      <h3>Looker Studio filter <em>Open source</em></h3>
+      <p>Select a sales channel without losing rows that have no channel. Useful when those rows hold the denominator of a conversion rate.</p>
+      <div class="stack">JavaScript · Looker Studio</div>
+    </a>
+    <a class="card" href="https://github.com/mkebiclioglu/ottoman-ledger" rel="noopener">
+      <h3>OttomanLedger <em>Dataset</em></h3>
+      <p>Explore Istanbul court records from 1513 to 1884. Each event links back to its transcription and machine translations in modern Turkish and English.</p>
+      <div class="stack">Python · Parquet</div>
+    </a>
+    <a class="card" href="https://mkebiclioglu.github.io/roman-dodecahedra/" rel="noopener">
+      <h3>Roman dodecahedra <em>Research</em></h3>
+      <p>Could these bronze objects have been military tools? I mapped the finds, compared them with Roman sites and tested 25 proposed uses.</p>
+      <div class="stack">Python · GeoJSON</div>
+    </a>
+  </div>
 </section>
 
 <section id="experience">
-  <div class="sh"><h2>Experience</h2><p>Boston, MA</p></div>
+  <div class="sh"><h2>Experience</h2></div>
 
   <div class="job">
-    <h3>CarGurus <span>· Senior Data Analytics Engineer</span></h3>
+    <h3>CarGurus <span>Senior Data Analytics Engineer</span></h3>
     <div class="when">Mar 2026 – Present</div>
     <ul>
-      <li>Own reliability, performance and cost of multi-terabyte pipelines behind executive dashboards, dealer products and ML features.</li>
-      <li>Six-figure annualized warehouse savings; built the CI/CD and automated review that catch issues before production.</li>
+      <li>I maintain multi-terabyte pipelines for executive dashboards, dealer products and machine learning models.</li>
+      <li>I built automated code reviews and continuous integration checks to catch pipeline errors before deployment.</li>
     </ul>
   </div>
 
   <div class="job">
-    <h3>Formlabs <span>· Analytics Team Lead</span></h3>
+    <h3>Formlabs <span>Analytics Team Lead</span></h3>
     <div class="when">Apr 2024 – Feb 2026</div>
     <ul>
-      <li>Partnered with the CRO, VP of Strategy and global Sales and Customer Service leaders across AMER, EMEA and APAC.</li>
-      <li>$5M+ in upsell opportunities from printer telemetry + Salesforce; 50% OPEX reduction over two years; 20% gain in team efficiency from one source of truth for performance data.</li>
-      <li>Built the company's first <a href="https://formlabs.com/company/contact/" rel="noopener">sales chatbot</a> (40+ leads a month).</li>
+      <li>I worked with the chief revenue officer and regional sales and service leaders to standardize performance reporting across the Americas, EMEA and Asia-Pacific.</li>
+      <li>At a company hackathon, I built Formlabs’ first <a href="https://formlabs.com/company/contact/" rel="noopener">sales chatbot</a> with Gemini. It brought in more than 40 leads a month.</li>
     </ul>
   </div>
 
   <div class="job">
-    <h3>Nestlé Nespresso <span>· Lead Data Analyst</span></h3>
+    <h3>Nestlé Nespresso <span>Lead Data Analyst</span></h3>
     <div class="when">Apr 2022 – Apr 2024</div>
     <div class="sub">Data Analyst → Senior Data Analyst → Lead Data Analyst</div>
     <ul>
-      <li>Led the A/B testing program and built an automated experimentation tool: +5% marketing incrementality, presented to the C-suite quarterly.</li>
-      <li>Productized a self-training churn model worth ~$5M in incremental annual revenue.</li>
+      <li>I led the A/B testing program, automated campaign analysis and presented the results to executives each quarter. Marketing incrementality improved by 5%.</li>
     </ul>
   </div>
 
   <div class="job">
-    <h3>PatientPop, a Tebra company <span>· Data Analyst</span></h3>
+    <h3>PatientPop (now Tebra) <span>Data Analyst</span></h3>
     <div class="when">Jul 2021 – Apr 2022</div>
     <ul>
-      <li>Moved sales from lead-based to account-based: Salesforce automation plus a semantic layer that cut rep qualification time 20%.</li>
-      <li>Built an XGBoost sales forecast and automated ARR/NRR campaign reporting for executives.</li>
+      <li>I grouped Salesforce leads by provider account so reps could review a whole practice at once. Qualification took 20% less time.</li>
+      <li>I built a sales forecast with XGBoost and automated reporting on recurring revenue and retention.</li>
     </ul>
   </div>
 
   <div class="job">
-    <h3>Formlabs <span>· Sales Operations Analyst</span></h3>
+    <h3>Formlabs <span>Sales Operations Analyst</span></h3>
     <div class="when">Jan 2020 – Jul 2021</div>
     <div class="sub">Associate Sales Operations Analyst → Sales Operations Analyst</div>
     <ul>
-      <li>Built the first global sales reporting system, designed the 2021 sales comp plan, and led the Outreach → Salesforce HVS migration ($15K+ saved).</li>
-      <li>LTV and retention analysis that supported the $150M Series E.</li>
+      <li>I built global sales reporting in Redshift for more than 50 reps, saving five hours of manual reporting a week.</li>
+      <li>I designed the 2021 sales compensation plan and led the move from Outreach to Salesforce High Velocity Sales, saving over $15,000.</li>
+      <li>My analysis of customer lifetime value and retention supported the $150M Series E.</li>
     </ul>
   </div>
 
   <div class="job">
-    <h3>Granite Telecommunications <span>· Financial Analyst</span></h3>
+    <h3>Granite Telecommunications <span>Financial Analyst</span></h3>
     <div class="when">Jun 2019 – Jan 2020</div>
     <ul>
-      <li>Generated the most quotes for sales reps at a 0.5-day average turnaround and championed Salesforce CPQ; named a "Value Creator" by the COO for automation saving 10+ hours a week.</li>
+      <li>I prepared sales quotes in half a day on average and automated work that took more than ten hours a week. The COO named me a “Value Creator” for that work.</li>
     </ul>
   </div>
 </section>
 
 <section id="skills">
-  <div class="sh"><h2>Toolkit</h2></div>
+  <div class="sh"><h2>Skills</h2></div>
   <div class="skills">
     <div class="skill">
       <h3>Revenue systems</h3>
-      <div class="chips"><span>Salesforce</span><span>Salesforce CPQ</span><span>Marketing Cloud</span><span>Outreach</span><span>NetSuite</span><span>Comp plans</span><span>Forecasting</span></div>
+      <div class="chips"><span>Salesforce</span><span>Salesforce CPQ</span><span>Marketing Cloud</span><span>Outreach</span><span>NetSuite</span><span>Commission plans</span><span>Forecasting</span></div>
     </div>
     <div class="skill">
       <h3>Data</h3>
@@ -297,49 +318,11 @@
   </div>
 </section>
 
-<section id="projects">
-  <div class="sh"><h2>Side projects</h2><p><a href="https://github.com/mkebiclioglu" rel="noopener">All on GitHub →</a></p></div>
-  <div class="projects">
-    <a class="card" href="https://compslate.com" rel="noopener">
-      <h3>CompSlate <em>Live</em></h3>
-      <p>Sales compensation for small teams, run from chat: plans, accelerators, ramps and clawbacks, set up by talking to it.</p>
-      <div class="stack">TypeScript · AWS · MCP · Claude</div>
-    </a>
-    <div class="card">
-      <h3>Print from Claude <em>Open source</em></h3>
-      <p>Prepare and send jobs to Formlabs 3D printers from Claude Code, Claude Desktop, Cursor or any MCP client, with a headless Linux build.</p>
-      <div class="repos"><a href="https://github.com/mkebiclioglu/formlabs-local-mcp" rel="noopener">MCP server</a> · <a href="https://github.com/mkebiclioglu/formlabs-claude-skills" rel="noopener">Claude Code plugin</a> · <a href="https://github.com/mkebiclioglu/preform-linux" rel="noopener">Linux build</a></div>
-      <div class="stack">TypeScript · MCP · 2.5K+ npm downloads</div>
-    </div>
-    <a class="card" href="https://github.com/mkebiclioglu/fauxflake" rel="noopener">
-      <h3>fauxflake <em>Open source</em></h3>
-      <p>dbt + Snowflake CI on DuckDB with synthetic data. No credentials, no warehouse bill.</p>
-      <div class="stack">Python · dbt · DuckDB</div>
-    </a>
-    <a class="card" href="https://github.com/mkebiclioglu/adaptive-wh-bench" rel="noopener">
-      <h3>Adaptive warehouse benchmark <em>Research</em></h3>
-      <p>Do Snowflake adaptive warehouses win for dbt jobs? 40 cold runs on three public projects.</p>
-      <div class="stack">Python · Snowflake · dbt</div>
-    </a>
-    <a class="card" href="https://github.com/mkebiclioglu/saas-incidents" rel="noopener">
-      <h3>SaaS incidents <em>Research</em></h3>
-      <p>Are SaaS and cloud outages going up? Monthly counts from vendors' own status pages, 2020–2026.</p>
-      <div class="stack">Python · Internet Archive</div>
-    </a>
-    <a class="card" href="https://github.com/mkebiclioglu/looker-null-preserver-filter" rel="noopener">
-      <h3>Null-friendly Looker filter <em>Open source</em></h3>
-      <p>A dashboard filter that keeps null rows, so ratio KPIs don't break when viewers filter.</p>
-      <div class="stack">JavaScript · Looker Studio</div>
-    </a>
-  </div>
-  <p class="fun">For fun: <a href="https://mkebiclioglu.github.io/roman-dodecahedra/" rel="noopener">Roman dodecahedra</a>, an open dataset and hypothesis tests for a bronze object nobody has explained in 1,800 years.</p>
-</section>
-
 </main>
 
 <footer>
   <div class="wrap">
-    <span>Mustafa Kutay Ebiclioglu · Boston, MA · BA Economics, Boston University</span>
+    <span>Mustafa Kutay Ebiclioglu · Boston, MA · BA in Economics, Boston University</span>
     <a href="https://www.linkedin.com/in/mkebiclioglu/" rel="me noopener">LinkedIn</a>
   </div>
 </footer>
