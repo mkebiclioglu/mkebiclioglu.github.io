@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mustafa Kutay Ebiclioglu · GTM Engineering &amp; Analytics</title>
-<meta name="description" content="Boston-based engineer building sales, marketing and retention systems. Startup analytics experience at Formlabs and PatientPop, now at CarGurus.">
+<meta name="description" content="Kutay Ebiclioglu is a Senior Data Analytics Engineer at CarGurus. He previously led analytics for sales and customer service at Formlabs.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mustafa Kutay Ebiclioglu · GTM Engineering &amp; Analytics">
-<meta property="og:description" content="Boston-based engineer building sales, marketing and retention systems. Startup analytics experience at Formlabs and PatientPop, now at CarGurus.">
+<meta property="og:description" content="Kutay Ebiclioglu is a Senior Data Analytics Engineer at CarGurus. He previously led analytics for sales and customer service at Formlabs.">
 <meta property="og:url" content="https://mkebiclioglu.github.io/">
 <meta property="og:image" content="https://mkebiclioglu.github.io/images/headshot.jpg">
 <meta name="twitter:card" content="summary">
@@ -65,10 +65,7 @@
   .hero { display: grid; grid-template-columns: 1fr 200px; gap: 48px; align-items: center; padding: 56px 0 48px; }
   .tag { font-size: 14px; font-weight: 600; color: var(--good); margin: 0 0 14px; }
   h1 { text-wrap: balance; font-size: clamp(34px, 5vw, 50px); line-height: 1.06; letter-spacing: -.035em; font-weight: 700; margin: 0 0 18px; }
-  h1 span { white-space: nowrap; }
-  .lede { font-size: 18px; line-height: 1.6; margin: 0 0 14px; max-width: 36em; }
-  .now { font-size: 16px; max-width: 38em; margin: 0 0 24px; }
-  .now a { color: var(--accent); text-underline-offset: 3px; }
+  .lede { font-size: 18px; line-height: 1.6; margin: 0 0 22px; max-width: 34em; }
   .facts { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: var(--muted); margin: 0; padding: 0; list-style: none; }
   .facts a, .sh a, .job a { color: var(--accent); text-underline-offset: 3px; }
   .photo { width: 200px; height: 200px; border-radius: 20px; object-fit: cover; }
@@ -85,7 +82,6 @@
   .case h3 { font-size: 17px; margin: 0; line-height: 1.4; }
   .case h3 span { display: block; color: var(--muted); font-size: 13px; font-weight: 500; margin-bottom: 5px; }
   .case p { margin: 0; }
-  .case strong { color: var(--good); }
 
   /* Experience */
   .job { display: grid; grid-template-columns: 1fr auto; gap: 2px 24px; padding: 20px 0; border-bottom: 1px solid var(--line); }
@@ -166,9 +162,8 @@
 <header class="hero">
   <div>
     <p class="tag">GTM engineering &amp; analytics · Boston, MA</p>
-    <h1>I build systems for <span>go-to-market</span> teams.</h1>
-    <p class="lede">I’m Kutay. I’ve spent seven years working with sales and marketing leaders on forecasting, compensation and customer retention. My background is in startup analytics. At Formlabs, I led analytics for sales and customer service. At PatientPop, I built Salesforce automation that cut account qualification time by 20%.</p>
-    <p class="now">Today I’m a Senior Data Analytics Engineer at CarGurus. I’m also building <a href="https://compslate.com">CompSlate</a>, a commission platform for small sales teams.</p>
+    <h1>Hi, I’m Kutay.</h1>
+    <p class="lede">I’m currently a Senior Data Analytics Engineer at CarGurus. Previously, I led analytics for the sales and customer service teams at Formlabs.</p>
     <ul class="facts">
       <li><a href="#impact">Selected work</a></li>
       <li><a href="#projects">Side projects</a></li>
@@ -181,20 +176,20 @@
 <section id="impact">
   <div class="sh"><h2>Selected work</h2></div>
   <article class="case">
-    <h3><span>Formlabs</span>Which customers needed more capacity?</h3>
-    <p>I connected printer usage data to Salesforce so reps could spot customers running close to capacity. The team identified <strong>over $5M in upsell opportunities</strong>.</p>
+    <h3><span>Formlabs</span>Printer usage in Salesforce</h3>
+    <p>I added printer usage data to Salesforce so sales reps could see which customers might need another printer.</p>
   </article>
   <article class="case">
-    <h3><span>Nespresso</span>Who was about to stop ordering?</h3>
-    <p>I built a model that flagged customers at risk of leaving, retrained it automatically and monitored it for drift. The retention effort generated <strong>about $5M in additional revenue per year</strong>.</p>
+    <h3><span>Nespresso</span>Customer retention</h3>
+    <p>I built a model to flag customers who were likely to stop ordering.</p>
   </article>
   <article class="case">
-    <h3><span>CarGurus</span>Which queries cost the most?</h3>
-    <p>I traced Snowflake costs back to individual queries and rewrote the most expensive ones. That saved the company an estimated <strong>six figures a year</strong>.</p>
+    <h3><span>CarGurus</span>Snowflake costs</h3>
+    <p>I cut warehouse costs by finding and rewriting expensive SQL queries.</p>
   </article>
   <article class="case">
-    <h3><span>Formlabs</span>Were spending cuts on track?</h3>
-    <p>I built monthly expense reports from NetSuite and reviewed them with the executive team. Over two years, <strong>operating expenses fell 50%</strong>.</p>
+    <h3><span>Formlabs</span>Expense reporting</h3>
+    <p>I built reports from NetSuite data and reviewed spending with the executive team each month.</p>
   </article>
 </section>
 
@@ -203,43 +198,43 @@
   <div class="projects">
     <a class="card" href="https://compslate.com" rel="noopener">
       <h3>CompSlate <em>Product</em></h3>
-      <p>Describe a commission plan in chat. Reps can see what they earned on each deal, including when a higher rate kicked in.</p>
+      <p>Set up a commission plan in chat and see what each rep earned per deal.</p>
       <div class="stack">TypeScript · AWS · MCP</div>
     </a>
     <a class="card" href="https://github.com/mkebiclioglu/fauxflake" rel="noopener">
       <h3>fauxflake <em>Open source</em></h3>
-      <p>Run a Snowflake dbt project on your laptop. Generate test data from the SQL and compare rows before and after a change.</p>
+      <p>Run Snowflake dbt models on your laptop using DuckDB and synthetic data.</p>
       <div class="stack">Python · DuckDB · dbt</div>
     </a>
     <a class="card" href="https://github.com/mkebiclioglu/adaptive-wh-bench" rel="noopener">
       <h3>Snowflake benchmarks <em>Research</em></h3>
-      <p>I ran three dbt projects 40 times in total. Compare runtime and credit usage on standard and adaptive warehouses.</p>
+      <p>I compared the speed and cost of standard and adaptive Snowflake warehouses across 40 dbt runs.</p>
       <div class="stack">Python · Snowflake · dbt</div>
     </a>
     <div class="card">
       <h3>Formlabs print tools <em>Open source</em></h3>
-      <p>Prepare a 3D model in chat, check the supports and estimate print time. Save a preview before sending the job to a printer.</p>
+      <p>Prepare a 3D print in chat, preview it and send it to a Formlabs printer.</p>
       <div class="repos"><a href="https://github.com/mkebiclioglu/formlabs-local-mcp">MCP server</a> · <a href="https://github.com/mkebiclioglu/formlabs-claude-skills">Claude Code plugin</a> · <a href="https://github.com/mkebiclioglu/preform-linux">Linux setup</a></div>
       <div class="stack">TypeScript · MCP · Docker</div>
     </div>
     <a class="card" href="https://github.com/mkebiclioglu/saas-incidents" rel="noopener">
       <h3>SaaS incidents <em>Research</em></h3>
-      <p>I counted incidents reported by 36 vendors each month from 2020 through October 2026. The monthly average was 164 in 2020 and 167 in 2026 through October.</p>
+      <p>I tracked monthly incidents reported by 36 software and cloud providers from 2020 through October 2026.</p>
       <div class="stack">Python · Internet Archive</div>
     </a>
     <a class="card" href="https://github.com/mkebiclioglu/looker-null-preserver-filter" rel="noopener">
       <h3>Looker Studio filter <em>Open source</em></h3>
-      <p>Select a sales channel without losing rows that have no channel. Useful when those rows hold the denominator of a conversion rate.</p>
+      <p>Filter a chart by category and keep rows that have no category.</p>
       <div class="stack">JavaScript · Looker Studio</div>
     </a>
     <a class="card" href="https://github.com/mkebiclioglu/ottoman-ledger" rel="noopener">
       <h3>OttomanLedger <em>Dataset</em></h3>
-      <p>Explore Istanbul court records from 1513 to 1884. Each event links back to its transcription and machine translations in modern Turkish and English.</p>
+      <p>Explore Istanbul’s Ottoman court records from 1513 to 1884, with machine translations in Turkish and English.</p>
       <div class="stack">Python · Parquet</div>
     </a>
     <a class="card" href="https://mkebiclioglu.github.io/roman-dodecahedra/" rel="noopener">
       <h3>Roman dodecahedra <em>Research</em></h3>
-      <p>Could these bronze objects have been military tools? I mapped the finds, compared them with Roman sites and tested 25 proposed uses.</p>
+      <p>I mapped Roman dodecahedra and tested 25 theories about what they were used for.</p>
       <div class="stack">Python · GeoJSON</div>
     </a>
   </div>
@@ -252,8 +247,7 @@
     <h3>CarGurus <span>Senior Data Analytics Engineer</span></h3>
     <div class="when">Mar 2026 – Present</div>
     <ul>
-      <li>I maintain multi-terabyte pipelines for executive dashboards, dealer products and machine learning models.</li>
-      <li>I built automated code reviews and continuous integration checks to catch pipeline errors before deployment.</li>
+      <li>I work on the data pipelines behind dealer products, dashboards and machine learning models.</li>
     </ul>
   </div>
 
@@ -261,8 +255,8 @@
     <h3>Formlabs <span>Analytics Team Lead</span></h3>
     <div class="when">Apr 2024 – Feb 2026</div>
     <ul>
-      <li>I worked with the CRO, VP of Strategy and regional sales and service leaders to standardize how teams measured performance across the Americas, EMEA and Asia-Pacific.</li>
-      <li>At a company hackathon, I built Formlabs’ first <a href="https://formlabs.com/company/contact/" rel="noopener">sales chatbot</a> with Gemini. It brought in more than 40 leads a month.</li>
+      <li>I worked with sales and service leaders to set common performance metrics across regions.</li>
+      <li>I built Formlabs’ first <a href="https://formlabs.com/company/contact/" rel="noopener">sales chatbot</a>, which brought in over 40 leads a month.</li>
     </ul>
   </div>
 
@@ -271,7 +265,7 @@
     <div class="when">Apr 2022 – Apr 2024</div>
     <div class="sub">Data Analyst → Senior Data Analyst → Lead Data Analyst</div>
     <ul>
-      <li>I led the A/B testing program, automated campaign analysis and presented the results to executives each quarter. Marketing incrementality improved by 5%.</li>
+      <li>I led A/B testing for marketing campaigns and automated the reporting.</li>
     </ul>
   </div>
 
@@ -279,8 +273,8 @@
     <h3>PatientPop (now Tebra) <span>Data Analyst</span></h3>
     <div class="when">Jul 2021 – Apr 2022</div>
     <ul>
-      <li>I grouped Salesforce leads by provider account so reps could review a whole practice at once. Qualification took 20% less time.</li>
-      <li>I built a sales forecast with XGBoost and automated reporting on recurring revenue and retention.</li>
+      <li>I grouped leads by medical practice in Salesforce, cutting qualification time by 20%.</li>
+      <li>I built a sales forecast and automated revenue and retention reports.</li>
     </ul>
   </div>
 
@@ -289,9 +283,8 @@
     <div class="when">Jan 2020 – Jul 2021</div>
     <div class="sub">Associate Sales Operations Analyst → Sales Operations Analyst</div>
     <ul>
-      <li>I built global sales reporting in Redshift for more than 50 reps, saving five hours of manual reporting a week.</li>
-      <li>I designed the 2021 sales compensation plan and led the move from Outreach to Salesforce High Velocity Sales, saving over $15,000.</li>
-      <li>My analysis of customer lifetime value and retention supported the $150M Series E.</li>
+      <li>I designed the 2021 sales compensation plan and built reports for more than 50 sales reps.</li>
+      <li>I analyzed customer retention and lifetime value for the Series E funding round.</li>
     </ul>
   </div>
 
@@ -299,7 +292,7 @@
     <h3>Granite Telecommunications <span>Financial Analyst</span></h3>
     <div class="when">Jun 2019 – Jan 2020</div>
     <ul>
-      <li>I prepared sales quotes in half a day on average and automated work that took more than ten hours a week. The COO named me a “Value Creator” for that work.</li>
+      <li>I prepared sales quotes and automated tasks that took more than ten hours a week.</li>
     </ul>
   </div>
 </section>
