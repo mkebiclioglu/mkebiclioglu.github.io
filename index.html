@@ -63,9 +63,9 @@
 
   /* Hero */
   .hero { display: grid; grid-template-columns: 1fr 200px; gap: 48px; align-items: center; padding: 56px 0 48px; }
-  .tag { font-size: 14px; font-weight: 600; color: var(--good); margin: 0 0 14px; }
-  h1 { text-wrap: balance; font-size: clamp(34px, 5vw, 50px); line-height: 1.06; letter-spacing: -.035em; font-weight: 700; margin: 0 0 18px; }
-  .lede { font-size: 18px; line-height: 1.6; margin: 0 0 22px; max-width: 34em; }
+  .tag { font-size: 16px; font-weight: 600; color: var(--good); margin: 0 0 14px; }
+  h1 { text-wrap: balance; font-size: clamp(32px, 4.6vw, 46px); line-height: 1.06; letter-spacing: -.035em; font-weight: 700; margin: 0 0 12px; }
+  .lede { font-size: 17px; line-height: 1.6; margin: 0 0 22px; max-width: 34em; }
   .facts { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: var(--muted); margin: 0; padding: 0; list-style: none; }
   .facts a, .sh a, .job a { color: var(--accent); text-underline-offset: 3px; }
   .photo { width: 200px; height: 200px; border-radius: 20px; object-fit: cover; }
@@ -79,9 +79,11 @@
   /* Selected work */
   .case { display: grid; grid-template-columns: minmax(180px, 1fr) 2fr; gap: 32px; align-items: baseline; padding: 21px 0; border-top: 1px solid var(--line); }
   .case:last-child { padding-bottom: 0; }
-  .case h3 { font-size: 17px; margin: 0; line-height: 1.4; }
-  .case h3 span { display: block; color: var(--muted); font-size: 13px; font-weight: 500; margin-bottom: 5px; }
+  .case h3 { font-size: 15px; margin: 0; line-height: 1.4; }
   .case p { margin: 0; }
+  .case h3 strong { display: block; font-size: 28px; font-weight: 650; color: var(--good); letter-spacing: -.03em; line-height: 1.2; margin-bottom: 4px; }
+  .case p b { display: block; font-size: 15px; margin-bottom: 4px; }
+  .case a { color: var(--accent); text-underline-offset: 3px; }
 
   /* Experience */
   .job { display: grid; grid-template-columns: 1fr auto; gap: 2px 24px; padding: 20px 0; border-bottom: 1px solid var(--line); }
@@ -121,8 +123,12 @@
 
   @media (max-width: 820px) {
     .links a:not(.pill) { display: none; }
-    .hero { grid-template-columns: 1fr; gap: 24px; padding-top: 40px; }
-    .photo { order: -1; width: 104px; height: 104px; border-radius: 16px; }
+    .hero { grid-template-columns: minmax(0,1fr) 68px; gap: 16px 12px; padding: 32px 0; }
+    .hero > div { display: contents; }
+    .hero h1 { margin: 0; font-size: clamp(26px, 8vw, 36px); }
+    .photo { grid-area: 1 / 2; width: 68px; height: 68px; border-radius: 12px; }
+    .hero .tag, .hero .lede, .hero .facts { grid-column: 1 / -1; margin: 0; }
+    .hero .facts { gap: 6px 14px; font-size: 13px; }
     .skills, .projects { grid-template-columns: 1fr; }
     .case { grid-template-columns: 1fr; gap: 8px; }
     .job { grid-template-columns: 1fr; }
@@ -143,11 +149,11 @@
 
 <nav>
   <div class="wrap">
-    <a class="brand" href="#top">Mustafa Kutay Ebiclioglu</a>
+    <a class="brand" href="#top">GTM Engineering &amp; Analytics</a>
     <div class="links">
       <a href="#impact">Work</a>
-      <a href="#projects">Projects</a>
       <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
       <a href="#skills">Skills</a>
       <a class="pill" href="https://www.linkedin.com/in/mkebiclioglu/" rel="me noopener">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
@@ -161,12 +167,13 @@
 
 <header class="hero">
   <div>
-    <p class="tag">GTM engineering &amp; analytics · Boston, MA</p>
-    <h1>Hi, I’m Kutay.</h1>
-    <p class="lede">I’m a Senior Data Analytics Engineer at CarGurus. At Formlabs, I led analytics for sales and customer service, working directly with the Chief Revenue Officer and VP of Strategy.</p>
+    <h1>Mustafa Kutay Ebiclioglu</h1>
+    <p class="tag">Senior Data Analytics Engineer at CarGurus · Boston, MA</p>
+    <p class="lede">Previously led sales and customer service analytics at Formlabs, working directly with the Chief Revenue Officer and VP of Strategy.</p>
     <ul class="facts">
       <li><a href="#impact">Selected work</a></li>
-      <li><a href="#projects">Side projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
       <li><a href="https://github.com/mkebiclioglu" rel="me noopener">GitHub ↗</a></li>
     </ul>
   </div>
@@ -176,72 +183,21 @@
 <section id="impact">
   <div class="sh"><h2>Selected work</h2></div>
   <article class="case">
-    <h3><span>Formlabs</span>Monthly operating reviews</h3>
-    <p>I built reports from NetSuite data and walked the executive team through changes in spending each month.</p>
+    <h3><strong>50%</strong>lower operating expenses in 2 years</h3>
+    <p><b>Formlabs</b>Built monthly expense reports and advised the executive team on where to reduce spending.</p>
   </article>
   <article class="case">
-    <h3><span>Nespresso</span>Marketing performance</h3>
-    <p>Each quarter, I showed the executive team which marketing campaigns increased sales, using results from our A/B tests.</p>
+    <h3><strong>5%</strong>increase in marketing incrementality</h3>
+    <p><b>Nespresso</b>Led A/B testing across customer segments and presented campaign results to the executive team each quarter.</p>
   </article>
   <article class="case">
-    <h3><span>Formlabs</span>Printer usage</h3>
-    <p>I used printer activity to help sales reps identify customers who might need another printer.</p>
+    <h3><strong>40+</strong>sales leads per month</h3>
+    <p><b>Formlabs</b>Built the company’s first <a href="https://formlabs.com/company/contact/" rel="noopener">sales chatbot</a> with Gemini to connect website visitors with sales reps.</p>
   </article>
   <article class="case">
-    <h3><span>Nespresso</span>Customer retention</h3>
-    <p>I built a model to flag customers who were likely to stop ordering.</p>
+    <h3><strong>5 hours</strong>saved each week</h3>
+    <p><b>Formlabs</b>Replaced manual reporting with real-time sales reports for executives and more than 50 sales reps.</p>
   </article>
-  <article class="case">
-    <h3><span>CarGurus</span>Snowflake costs</h3>
-    <p>I cut warehouse costs by finding and rewriting expensive SQL queries.</p>
-  </article>
-</section>
-
-<section id="projects">
-  <div class="sh"><h2>Side projects</h2><p><a href="https://github.com/mkebiclioglu?tab=repositories">All repositories ↗</a></p></div>
-  <div class="projects">
-    <a class="card" href="https://compslate.com" rel="noopener">
-      <h3>CompSlate <em>Product</em></h3>
-      <p>Set up a commission plan in chat and see what each rep earned per deal.</p>
-      <div class="stack">TypeScript · AWS · MCP</div>
-    </a>
-    <a class="card" href="https://github.com/mkebiclioglu/fauxflake" rel="noopener">
-      <h3>fauxflake <em>Open source</em></h3>
-      <p>Run Snowflake dbt models on your laptop using DuckDB and synthetic data.</p>
-      <div class="stack">Python · DuckDB · dbt</div>
-    </a>
-    <a class="card" href="https://github.com/mkebiclioglu/adaptive-wh-bench" rel="noopener">
-      <h3>Snowflake benchmarks <em>Research</em></h3>
-      <p>I compared the speed and cost of standard and adaptive Snowflake warehouses across 40 dbt runs.</p>
-      <div class="stack">Python · Snowflake · dbt</div>
-    </a>
-    <div class="card">
-      <h3>Formlabs print tools <em>Open source</em></h3>
-      <p>Prepare a 3D print in chat, preview it and send it to a Formlabs printer.</p>
-      <div class="repos"><a href="https://github.com/mkebiclioglu/formlabs-local-mcp">MCP server</a> · <a href="https://github.com/mkebiclioglu/formlabs-claude-skills">Claude Code plugin</a> · <a href="https://github.com/mkebiclioglu/preform-linux">Linux setup</a></div>
-      <div class="stack">TypeScript · MCP · Docker</div>
-    </div>
-    <a class="card" href="https://github.com/mkebiclioglu/saas-incidents" rel="noopener">
-      <h3>SaaS incidents <em>Research</em></h3>
-      <p>I tracked monthly incidents reported by 36 software and cloud providers from 2020 through October 2026.</p>
-      <div class="stack">Python · Internet Archive</div>
-    </a>
-    <a class="card" href="https://github.com/mkebiclioglu/looker-null-preserver-filter" rel="noopener">
-      <h3>Looker Studio filter <em>Open source</em></h3>
-      <p>Filter a chart by category and keep rows that have no category.</p>
-      <div class="stack">JavaScript · Looker Studio</div>
-    </a>
-    <a class="card" href="https://github.com/mkebiclioglu/ottoman-ledger" rel="noopener">
-      <h3>OttomanLedger <em>Dataset</em></h3>
-      <p>Explore Istanbul’s Ottoman court records from 1513 to 1884, with machine translations in Turkish and English.</p>
-      <div class="stack">Python · Parquet</div>
-    </a>
-    <a class="card" href="https://mkebiclioglu.github.io/roman-dodecahedra/" rel="noopener">
-      <h3>Roman dodecahedra <em>Research</em></h3>
-      <p>I mapped Roman dodecahedra and tested 25 theories about what they were used for.</p>
-      <div class="stack">Python · GeoJSON</div>
-    </a>
-  </div>
 </section>
 
 <section id="experience">
@@ -251,7 +207,8 @@
     <h3>CarGurus <span>Senior Data Analytics Engineer</span></h3>
     <div class="when">Mar 2026 – Present</div>
     <ul>
-      <li>I work on the data pipelines behind executive dashboards, dealer products and machine learning models.</li>
+      <li>Manage the cost and reliability of data pipelines for executive dashboards, dealer products and machine learning models.</li>
+      <li>Reduced Snowflake costs by optimizing the most expensive queries.</li>
     </ul>
   </div>
 
@@ -259,8 +216,8 @@
     <h3>Formlabs <span>Analytics Team Lead</span></h3>
     <div class="when">Apr 2024 – Feb 2026</div>
     <ul>
-      <li>I worked with regional leaders to define a common set of sales and service metrics for the executive team.</li>
-      <li>I built Formlabs’ first <a href="https://formlabs.com/company/contact/" rel="noopener">sales chatbot</a>, which brought in over 40 leads a month.</li>
+      <li>Standardized performance reporting across regional sales and service teams for executive reviews.</li>
+      <li>Used printer activity to identify customers who might need additional printers.</li>
     </ul>
   </div>
 
@@ -269,7 +226,7 @@
     <div class="when">Apr 2022 – Apr 2024</div>
     <div class="sub">Data Analyst → Senior Data Analyst → Lead Data Analyst</div>
     <ul>
-      <li>I led A/B testing for marketing campaigns and automated the reporting.</li>
+      <li>Automated campaign reporting and built a model to identify customers at risk of leaving.</li>
     </ul>
   </div>
 
@@ -278,8 +235,8 @@
     <div class="when">Jan 2020 – Jul 2021</div>
     <div class="sub">Associate Sales Operations Analyst → Sales Operations Analyst</div>
     <ul>
-      <li>I designed the 2021 sales compensation plan and built reports for more than 50 sales reps.</li>
-      <li>I analyzed customer retention and lifetime value for the Series E funding round.</li>
+      <li>Designed the 2021 sales compensation plan.</li>
+      <li>Analyzed customer retention and lifetime value for the Series E funding round.</li>
     </ul>
   </div>
 
@@ -287,8 +244,55 @@
     <h3>Granite Telecommunications <span>Financial Analyst</span></h3>
     <div class="when">Jun 2019 – Jan 2020</div>
     <ul>
-      <li>I prepared sales quotes and automated tasks that took more than ten hours a week.</li>
+      <li>Automated more than 10 hours of work per week and prepared sales quotes in half a day on average.</li>
     </ul>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="sh"><h2>Projects</h2><p><a href="https://github.com/mkebiclioglu?tab=repositories">All repositories ↗</a></p></div>
+  <div class="projects">
+    <a class="card" href="https://compslate.com" rel="noopener">
+      <h3>CompSlate <em>Product</em></h3>
+      <p>Commission tracking for small sales teams. Each payout shows the deals and rates behind it.</p>
+      <div class="stack">TypeScript · AWS · MCP</div>
+    </a>
+    <a class="card" href="https://github.com/mkebiclioglu/fauxflake" rel="noopener">
+      <h3>fauxflake <em>Open source</em></h3>
+      <p>Local testing for Snowflake dbt projects using DuckDB and synthetic data.</p>
+      <div class="stack">Python · DuckDB · dbt</div>
+    </a>
+    <a class="card" href="https://github.com/mkebiclioglu/adaptive-wh-bench" rel="noopener">
+      <h3>Snowflake benchmarks <em>Research</em></h3>
+      <p>Runtime and credit usage across 40 dbt runs on standard and adaptive warehouses.</p>
+      <div class="stack">Python · Snowflake · dbt</div>
+    </a>
+    <div class="card">
+      <h3>Formlabs print tools <em>Open source</em></h3>
+      <p>Tools for preparing, previewing and sending 3D print jobs from an MCP client.</p>
+      <div class="repos"><a href="https://github.com/mkebiclioglu/formlabs-local-mcp">MCP server</a> · <a href="https://github.com/mkebiclioglu/formlabs-claude-skills">Claude Code plugin</a> · <a href="https://github.com/mkebiclioglu/preform-linux">Linux setup</a></div>
+      <div class="stack">TypeScript · MCP · Docker</div>
+    </div>
+    <a class="card" href="https://github.com/mkebiclioglu/saas-incidents" rel="noopener">
+      <h3>SaaS incidents <em>Research</em></h3>
+      <p>Monthly incident counts from 36 SaaS and cloud providers, January 2020 through October 2026.</p>
+      <div class="stack">Python · Internet Archive</div>
+    </a>
+    <a class="card" href="https://github.com/mkebiclioglu/looker-null-preserver-filter" rel="noopener">
+      <h3>Looker Studio filter <em>Open source</em></h3>
+      <p>A dashboard filter that keeps uncategorized rows when a category is selected.</p>
+      <div class="stack">JavaScript · Looker Studio</div>
+    </a>
+    <a class="card" href="https://github.com/mkebiclioglu/ottoman-ledger" rel="noopener">
+      <h3>OttomanLedger <em>Dataset</em></h3>
+      <p>Istanbul’s Ottoman court records from 1513 to 1884, with machine translations in modern Turkish and English.</p>
+      <div class="stack">Python · Parquet</div>
+    </a>
+    <a class="card" href="https://mkebiclioglu.github.io/roman-dodecahedra/" rel="noopener">
+      <h3>Roman dodecahedra <em>Research</em></h3>
+      <p>An interactive map of Roman finds and an analysis of 25 proposed uses for these bronze objects.</p>
+      <div class="stack">Python · GeoJSON</div>
+    </a>
   </div>
 </section>
 
