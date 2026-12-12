@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mustafa Kutay Ebiclioglu · Forward-Deployed Engineering &amp; Analytics</title>
-<meta name="description" content="Kutay Ebiclioglu, Senior Data Analytics Engineer at CarGurus in Boston. Selected work in sales operations, data infrastructure and open source.">
+<title>Mustafa Kutay Ebiclioglu · GTM Engineering &amp; Analytics</title>
+<meta name="description" content="Boston-based engineer building sales, marketing and retention systems. Startup analytics experience at Formlabs and PatientPop, now at CarGurus.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Mustafa Kutay Ebiclioglu · Forward-Deployed Engineering &amp; Analytics">
-<meta property="og:description" content="Kutay Ebiclioglu, Senior Data Analytics Engineer at CarGurus in Boston. Selected work in sales operations, data infrastructure and open source.">
+<meta property="og:title" content="Mustafa Kutay Ebiclioglu · GTM Engineering &amp; Analytics">
+<meta property="og:description" content="Boston-based engineer building sales, marketing and retention systems. Startup analytics experience at Formlabs and PatientPop, now at CarGurus.">
 <meta property="og:url" content="https://mkebiclioglu.github.io/">
 <meta property="og:image" content="https://mkebiclioglu.github.io/images/headshot.jpg">
 <meta name="twitter:card" content="summary">
@@ -64,8 +64,11 @@
   /* Hero */
   .hero { display: grid; grid-template-columns: 1fr 200px; gap: 48px; align-items: center; padding: 56px 0 48px; }
   .tag { font-size: 14px; font-weight: 600; color: var(--good); margin: 0 0 14px; }
-  h1 { font-size: clamp(34px, 5vw, 50px); line-height: 1.06; letter-spacing: -.035em; font-weight: 700; margin: 0 0 18px; }
-  .lede { font-size: 18px; line-height: 1.6; margin: 0 0 28px; max-width: 36em; }
+  h1 { text-wrap: balance; font-size: clamp(34px, 5vw, 50px); line-height: 1.06; letter-spacing: -.035em; font-weight: 700; margin: 0 0 18px; }
+  h1 span { white-space: nowrap; }
+  .lede { font-size: 18px; line-height: 1.6; margin: 0 0 14px; max-width: 36em; }
+  .now { font-size: 16px; max-width: 38em; margin: 0 0 24px; }
+  .now a { color: var(--accent); text-underline-offset: 3px; }
   .facts { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 14px; color: var(--muted); margin: 0; padding: 0; list-style: none; }
   .facts a, .sh a, .job a { color: var(--accent); text-underline-offset: 3px; }
   .photo { width: 200px; height: 200px; border-radius: 20px; object-fit: cover; }
@@ -162,9 +165,10 @@
 
 <header class="hero">
   <div>
-    <p class="tag">Forward-deployed engineering · Boston, MA</p>
-    <h1>Hi, I’m Kutay.</h1>
-    <p class="lede">I started out preparing sales quotes and designing commission plans. Today I’m a Senior Data Analytics Engineer at CarGurus, where I help teams catch errors in their data pipelines and spend less on Snowflake.</p>
+    <p class="tag">GTM engineering &amp; analytics · Boston, MA</p>
+    <h1>I build systems for <span>go-to-market</span> teams.</h1>
+    <p class="lede">I’m Kutay. I’ve spent seven years working with sales and marketing leaders on forecasting, compensation and customer retention. My background is in startup analytics. At Formlabs, I led analytics for sales and customer service. At PatientPop, I built Salesforce automation that cut account qualification time by 20%.</p>
+    <p class="now">Today I’m a Senior Data Analytics Engineer at CarGurus. I’m also building <a href="https://compslate.com">CompSlate</a>, a commission platform for small sales teams.</p>
     <ul class="facts">
       <li><a href="#impact">Selected work</a></li>
       <li><a href="#projects">Side projects</a></li>
@@ -177,16 +181,16 @@
 <section id="impact">
   <div class="sh"><h2>Selected work</h2></div>
   <article class="case">
-    <h3><span>CarGurus</span>What drove up Snowflake costs?</h3>
-    <p>I traced Snowflake costs back to individual queries and rewrote the most expensive ones. That saved the company an estimated <strong>six figures a year</strong>.</p>
-  </article>
-  <article class="case">
     <h3><span>Formlabs</span>Which customers needed more capacity?</h3>
-    <p>Reps could see what customers had bought. I used dbt to show them how often those printers ran, how much material they used and when prints failed, all by Salesforce account. The team identified <strong>over $5M in upsell opportunities</strong>.</p>
+    <p>I connected printer usage data to Salesforce so reps could spot customers running close to capacity. The team identified <strong>over $5M in upsell opportunities</strong>.</p>
   </article>
   <article class="case">
     <h3><span>Nespresso</span>Who was about to stop ordering?</h3>
     <p>I built a model that flagged customers at risk of leaving, retrained it automatically and monitored it for drift. The retention effort generated <strong>about $5M in additional revenue per year</strong>.</p>
+  </article>
+  <article class="case">
+    <h3><span>CarGurus</span>Which queries cost the most?</h3>
+    <p>I traced Snowflake costs back to individual queries and rewrote the most expensive ones. That saved the company an estimated <strong>six figures a year</strong>.</p>
   </article>
   <article class="case">
     <h3><span>Formlabs</span>Were spending cuts on track?</h3>
@@ -257,7 +261,7 @@
     <h3>Formlabs <span>Analytics Team Lead</span></h3>
     <div class="when">Apr 2024 – Feb 2026</div>
     <ul>
-      <li>I worked with the chief revenue officer and regional sales and service leaders to standardize performance reporting across the Americas, EMEA and Asia-Pacific.</li>
+      <li>I worked with the CRO, VP of Strategy and regional sales and service leaders to standardize how teams measured performance across the Americas, EMEA and Asia-Pacific.</li>
       <li>At a company hackathon, I built Formlabs’ first <a href="https://formlabs.com/company/contact/" rel="noopener">sales chatbot</a> with Gemini. It brought in more than 40 leads a month.</li>
     </ul>
   </div>
