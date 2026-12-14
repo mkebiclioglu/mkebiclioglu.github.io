@@ -1,0 +1,31 @@
+# Mustafa Kutay Ebiclioglu
+
+> Mustafa Kutay Ebiclioglu (goes by Kutay) is a Senior Data Analytics Engineer at CarGurus in Boston, MA. He previously led sales and customer service analytics at Formlabs, working directly with the Chief Revenue Officer and VP of Strategy, and before that was Lead Data Analyst at Nestlé Nespresso. He works on GTM (go-to-market) analytics, dbt and Snowflake data engineering, and LLM agent and MCP tooling.
+
+Results: $500K in annualized Snowflake warehouse savings (CarGurus), 50% lower operating expenses in 2 years (Formlabs), 5% increase in marketing incrementality (Nespresso), and 40+ sales leads per month from Formlabs' first sales chatbot, built with Gemini.
+
+Contact is through LinkedIn. BA in Economics, Boston University.
+
+## Profile
+
+- [Portfolio (Markdown)](https://mkebiclioglu.github.io/index.md): full page text: selected work, experience, projects, skills
+- [Portfolio (HTML)](https://mkebiclioglu.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/)
+- [GitHub](https://github.com/mkebiclioglu)
+- [Hugging Face](https://huggingface.co/mkebiclioglu)
+
+## Projects
+
+- [CompSlate](https://compslate.com): commission tracking for small sales teams; each payout shows the deals and rates behind it
+- [fauxflake](https://github.com/mkebiclioglu/fauxflake): local testing for Snowflake dbt projects using DuckDB and synthetic data, no warehouse credentials needed
+- [Snowflake adaptive warehouse benchmark](https://github.com/mkebiclioglu/adaptive-wh-bench): runtime and credit usage across 40 dbt runs on standard and adaptive warehouses
+- [Formlabs Local MCP](https://github.com/mkebiclioglu/formlabs-local-mcp): MCP server for preparing, previewing and sending Formlabs 3D print jobs, with a [Claude Code plugin](https://github.com/mkebiclioglu/formlabs-claude-skills) and [PreFormServer on Linux](https://github.com/mkebiclioglu/preform-linux)
+- [grind](https://github.com/mkebiclioglu/grind): a terminal coding agent with command approvals and resumable sessions
+- [Looker Studio filter](https://github.com/mkebiclioglu/looker-null-preserver-filter): a dashboard filter that keeps uncategorized rows when a category is selected
+
+## Research and datasets
+
+- [SaaS incidents](https://github.com/mkebiclioglu/saas-incidents): monthly incident counts from 36 SaaS and cloud providers, January 2020 through October 2026
+- [OttomanLedger](https://github.com/mkebiclioglu/ottoman-ledger): Istanbul's Ottoman court records (kadı sicilleri) from 1513 to 1884, with machine translations in modern Turkish and English; [dataset on Hugging Face](https://huggingface.co/datasets/mkebiclioglu/ottoman-ledger)
+- [Roman dodecahedra](https://mkebiclioglu.github.io/roman-dodecahedra/): an interactive map of Roman finds and an analysis of 25 proposed uses for these bronze objects; [catalogue on Hugging Face](https://huggingface.co/datasets/mkebiclioglu/roman-dodecahedra)
+- [Synthetic underwater footage](https://github.com/mkebiclioglu/sturgeon-sim2real): a study of how AI video enhancement affects fish counts and outlines in simulated Atlantic sturgeon clips
