@@ -1,28 +1,14 @@
-# Kutay’s portfolio
+# Kutay’s links
 
-[View the site](https://mkebiclioglu.github.io/) · [GitHub profile](https://github.com/mkebiclioglu/mkebiclioglu)
+[Live page](https://mkebiclioglu.github.io/) · [GitHub profile](https://github.com/mkebiclioglu)
 
-The page lives in [index.html](index.html). It includes the styles, navigation, work history and project links. The headshot and favicon live in [images/](images/).
+Keep work history, titles and achievements on [LinkedIn](https://www.linkedin.com/in/mkebiclioglu/).
+Edit the links in [index.html](index.html). The selected projects list lives only there.
+For profile URL changes, also check the structured data, [index.md](index.md) and [llms.txt](llms.txt).
 
-## Preview a change
+Preview locally with `python3 -m http.server 8000 --bind 127.0.0.1`.
+Open [localhost:8000](http://localhost:8000/) and check the profile links and
+project list on small and large screens in both light and dark mode.
 
-From the repository root, run this command with Python 3.
-
-```sh
-python3 -m http.server 8000 --bind 127.0.0.1
-```
-
-Open [localhost:8000](http://localhost:8000/). Check the navigation and project links at both phone and desktop widths. The colors follow the system’s light or dark setting.
-
-## Files for AI assistants and crawlers
-
-- [llms.txt](llms.txt): a short summary with links, following [llmstxt.org](https://llmstxt.org/).
-- [index.md](index.md): the full page as Markdown.
-- The JSON-LD block in the `<head>` of index.html describes the person and projects for search engines.
-- [robots.txt](robots.txt) and [sitemap.xml](sitemap.xml) allow all crawlers, AI crawlers included.
-
-Keep these in step with index.html when the page changes, and update the `lastmod` and `dateModified` dates.
-
-## Publish
-
-Push to `master` to update GitHub Pages. There’s no build step. When changing the introduction, update the page title, description and Open Graph tags in the same file so shared links match the page.
+Update the relevant dates in [sitemap.xml](sitemap.xml) and the page’s JSON-LD.
+GitHub Pages publishes from `master` without a build step.
